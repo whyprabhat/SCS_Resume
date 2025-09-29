@@ -1,0 +1,215 @@
+@font-face {
+    font-family: 'sony';
+    src: url('./SSTW02Bold.woff2') format('woff2');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'sony', 'Arial', sans-serif;
+}
+
+.container {
+    background-color: #ffffff;
+    width: 100%;
+    min-height: 100vh;
+}
+
+#header {
+    text-align: center;
+    background-color: #010b1d;
+    padding: 30px 20px;
+    border-bottom: 3px solid #020d20;
+    color: white;
+}
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+h3 {
+    font-size: 1.2em;
+    color: #f0f0f0;
+    text-transform: lowercase;
+    text-align: center;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.content {
+    width: 80vw;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+.content-section {
+    background-color: white;
+    color: black;
+    padding: 40px 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.content-section:hover {
+    transform: translateY(-5px);
+}
+
+#about {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    color: #333;
+}
+
+#education {
+    background: linear-gradient(135deg, #1e90ff, #4169e1);
+    color: white;
+}
+
+#skills {
+    background: linear-gradient(135deg, #ffd700, #ffb347);
+    color: #333;
+}
+
+#project {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+    color: white;
+}
+
+#contact {
+    background: linear-gradient(135deg, #20c997, #17a2b8);
+    color: white;
+}
+
+.content-section h2 {
+    font-size: 2.2em;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+#about h2 {
+    color: #333;
+}
+
+#education h2,
+#project h2,
+#contact h2 {
+    color: white;
+}
+
+#skills h2 {
+    color: #333;
+}
+
+#about p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.box {
+    background: white;
+    color: #333;
+    padding: 15px 20px;
+    width: 80%;
+    max-width: 500px;
+    margin: 15px auto;
+    border-radius: 8px;
+    font-size: 1.1em;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-left: 4px solid #007bff;
+    transition: all 0.3s ease;
+}
+
+.box:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#skills .box {
+    font-weight: 600;
+    border-left-color: #ffc107;
+}
+
+#project .project-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#project .project-item .box {
+    border-left-color: #dc3545;
+}
+
+#contact .box {
+    border-left-color: #28a745;
+    font-weight: 500;
+}
+
+.footer {
+    text-align: center;
+    background: linear-gradient(135deg, #081b3d, #0a2050);
+    padding: 25px;
+    color: white;
+    margin-top: 40px;
+    font-size: 1.1em;
+    border-top: 3px solid #007bff;
+}
+
+
+@media (max-width: 768px) {
+    .content {
+        width: 95vw;
+        padding: 10px;
+    }
+    
+    .content-section {
+        padding: 25px 20px;
+        margin-bottom: 20px;
+    }
+    
+    h1 {
+        font-size: 2em;
+    }
+    
+    h3 {
+        font-size: 1em;
+    }
+    
+    .content-section h2 {
+        font-size: 1.8em;
+    }
+    
+    .box {
+        width: 95%;
+        font-size: 1em;
+    }
+}
+
+@media (max-width: 480px) {
+    #header {
+        padding: 20px 15px;
+    }
+    
+    h1 {
+        font-size: 1.8em;
+    }
+    
+    .content-section {
+        padding: 20px 15px;
+    }
+    
+    .content-section h2 {
+        font-size: 1.5em;
+    }
+}
